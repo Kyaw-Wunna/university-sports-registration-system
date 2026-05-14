@@ -1,0 +1,37 @@
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+    height: 100vh;
+    background-color: antiquewhite;
+    
+}
+
+.form2{
+    position: relative; 
+    top: 120px;
+    margin: 30px;
+    left: 50px;
+
+}
+
+.stitle {
+    position: relative;
+    top: 100px;
+    margin: 30px;
+    left: 80px;
+}
+
+.table th{
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.table td{
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+
+.btn{
+    font-size: 22px;
+}

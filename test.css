@@ -1,0 +1,17 @@
+body{
+    height: 100vh;
+    background-image:linear-gradient(
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    ), url('./assets/img/newbuilding.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    position: relative;
+}
+
+h1{
+    color: red;
+    text-align: center;
+}

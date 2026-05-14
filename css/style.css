@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300&display=swap');
+
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+}
+
+
+/* Start Header */
+header{
+    height: 100vh;
+    background-image:linear-gradient(
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    ), url('../assets/img/mu.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    position: relative;
+}
+
+
+
+
+/* Start Navbar */
+.navbar{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5));
+    padding: 20px 30px;
+
+    transition: all 0.7s;
+}
+
+.navmenus{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7));
+    padding: 5px 30px;
+}
+
+.menuitems{
+    color: #eee;
+    font-size: 24px;
+    letter-spacing: 1px;
+
+    transition: color 0.5s;
+}
+
+.menuitems:hover{
+    color: rgb(57, 145, 245);
+}
+
+/* Toggle Button Animation */
+.navbuttons{
+
+    transition: 1s;
+    transform: rotate(0);
+}
+
+.navbuttons:focus{
+    box-shadow: none;
+}
+
+.changes.navbuttons{
+    transition: 1s;
+    transform: rotate(180deg);
+}
+
+.lines1, .lines2, .lines3{
+    width: 23px;
+    height: 3px;
+    margin: 5px;
+
+    transition: all ease-in-out 0.5s;
+}
+
+.changes .lines1{
+    /* transform: rotate(-45deg) translate(-5px,6px); */
+                                        /* left - , top -  */
+    transition-delay: 0.2s;
+    transform: rotate(41deg) translate(10px,-3px);
+    width: 13px;
+}
+
+.changes .lines2{
+    /* opacity: 0; */
+    opacity: 1;
+    border-radius: 0 50% 50% 0;
+    width: 22px;
+}
+
+.changes .lines3{
+    /* transform: rotate(45deg) translate(-5px,-6px); */
+    transition-delay: 0.2s;
+    transform: rotate(-41deg) translate(10px,3px);
+    width: 13px;
+}
+
+/* Toggle Button Animation End */
+
+/* End Navbar  */
+
+/* Start Banner  */
+
+
+
+.banners{
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.bannerheaders{
+    animation-name: bnani;
+    animation-duration: 2s;
+}
+
+.bannerparagraphs{
+    animation-name: bnani;
+    animation-duration: 2s;
+    animation-delay: 0.5s;
+
+    animation-fill-mode: backwards;
+}
+
+
+
+@keyframes bnani{
+    0%{
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+/* End Banner  */
+
+/* Start Mission Section  */
+.missions{
+    /* height: 100vh; */
+    /* background-color: #ADAAAA;
+     */
+     background-color: black;
+}
+
+.underlines{
+    width: 500px;
+    border: 3px solid #eee;
+    margin: auto;
+}
+
+.image.fromlefts{
+    animation-name:myanifromleft;
+    animation-duration: 3s;
+}
+
+.texts.fromrights{
+    animation-name: myanifromright;
+    animation-duration: 3s;
+}
+
+.container{
+    margin-top: 50px;
+}
+
+.container p{
+    margin-bottom: 15px;
+}
+
+
+.chart{
+    width: 400px; 
+    height: 300px; 
+    /* position: relative; */
+}
+/* @keyframes myanifromleft{
+    0%{
+        transform: translateX(-120px);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translate(0);
+        opacity: 1;
+    }
+}
+
+@keyframes myanifromright{
+    0%{
+        transform: translateX(120px);
+        opacity: 0;
+    }
+
+    100%{
+        transform: translate(0);
+        opacity: 1;
+    }
+} */
+
+/* End Mission Section  */
+
+
+

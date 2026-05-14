@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300&display=swap');
+
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+    height: 100vh;
+    background-color: antiquewhite;
+    
+}
+
+
+
+
+
+/* Start Navbar */
+.navbar{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5));
+    padding: 20px 30px;
+
+    transition: all 0.7s;
+}
+
+.navmenus{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7));
+    padding: 5px 30px;
+}
+
+.menuitems{
+    color: #eee;
+    font-size: 24px;
+    letter-spacing: 1px;
+
+    transition: color 0.5s;
+}
+
+.menuitems:hover{
+    color: rgb(57, 145, 245);
+}
+
+/* Toggle Button Animation */
+.navbuttons{
+
+    transition: 1s;
+    transform: rotate(0);
+}
+
+.navbuttons:focus{
+    box-shadow: none;
+}
+
+.changes.navbuttons{
+    transition: 1s;
+    transform: rotate(180deg);
+}
+
+.lines1, .lines2, .lines3{
+    width: 23px;
+    height: 3px;
+    margin: 5px;
+
+    transition: all ease-in-out 0.5s;
+}
+
+.changes .lines1{
+    /* transform: rotate(-45deg) translate(-5px,6px); */
+                                        /* left - , top -  */
+    transition-delay: 0.2s;
+    transform: rotate(41deg) translate(10px,-3px);
+    width: 13px;
+}
+
+.changes .lines2{
+    /* opacity: 0; */
+    opacity: 1;
+    border-radius: 0 50% 50% 0;
+    width: 22px;
+}
+
+.changes .lines3{
+    /* transform: rotate(45deg) translate(-5px,-6px); */
+    transition-delay: 0.2s;
+    transform: rotate(-41deg) translate(10px,3px);
+    width: 13px;
+}
+
+/* Toggle Button Animation End */
+
+/* End Navbar  */
+
+/* Start Form */
+.form{
+    position: relative; 
+    top: 120px;
+    margin: 30px;
+    left: 50px;
+}
+
+.title {
+    position: relative;
+    top: 100px;
+    margin: 30px;
+    left: 80px;
+}
+.sbtn{
+    position: relative;
+    top: 30px;
+}
+
+.cbtn{
+    padding: 20px;
+}
+
+.table th{
+    font-size: 28px;
+    font-weight: bolder;
+}
+
+.table td{
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+.btn{
+    font-size: 22px;
+}
+
+
+/* End Form */

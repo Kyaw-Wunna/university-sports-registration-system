@@ -1,0 +1,42 @@
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+    height: 100vh;
+    background-color: antiquewhite;
+    
+}
+
+.title{
+    position: relative;
+    top: 120px;
+    /* margin: 30px;
+    left: 80px; */
+}
+
+.title2{
+    position: relative;
+    top: 20px;
+    left: 120px;
+    font-size: 32px;
+}
+
+.t{
+    position: relative;
+    left: 120px;
+    top: 130px;
+}
+
+th{
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+td{
+    /* font-size: 30px; */
+    font-weight: bolder;
+}
+
+.rbtn{
+    /* position: relative; */
+    margin-top: 20px;
+}

@@ -1,0 +1,9 @@
+/* styles.css */
+body{
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+    height: 100vh;
+    background-color: lightgray;
+    font-size: 24px;
+    
+}

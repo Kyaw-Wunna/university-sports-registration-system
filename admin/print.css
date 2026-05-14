@@ -1,0 +1,154 @@
+@page
+{
+    size: A4;
+    margin: 0;
+}
+
+
+.print{
+    display: block;
+    visibility: block;
+}
+
+.no-print{
+    display: none;
+    visibility: none;
+}
+
+.glass{
+    display: none;
+    visibility: none;
+}
+
+.message{
+    display: none;
+    visibility: none;
+}
+
+.dashboard{
+    display: none;
+    visibility: none;
+}
+
+#print1{
+    display: none;
+    visibility: none;
+}
+
+#print2{
+    display: none;
+    visibility: none;
+}
+
+#print3{
+    display: none;
+    visibility: none;
+}
+
+#print6{
+    display: none;
+    visibility: none;
+}
+
+#print7{
+    display: none;
+    visibility: none;
+}   
+
+#print8{
+    display: none;
+    visibility: none;
+}
+
+#print9{
+    display: none;
+    visibility: none;
+}
+
+
+
+#table1{
+    display: none;
+    visibility: none;
+}
+
+
+#table2{
+    display: none;
+    visibility: none;
+}
+
+#searchBox{
+    display: none;
+    visibility: none;
+}  
+
+#searchBox2{
+    display: none;
+    visibility: none;
+}
+
+#table3{
+    display: none;
+    visibility: none;
+}
+
+/* #charts{
+    display: none;
+    visibility: none;
+} */
+
+/* #allCharts{
+    display: none;
+    visibility: none;
+} */
+
+#home{
+    display: none;
+    visibility: none;
+}
+
+.print#table1{
+    display: block;
+    visibility: block;
+}
+
+
+.print#table2{
+    display: block;
+    visibility: block;
+}
+
+
+
+.print#table3{
+    display: block;
+    visibility: block;
+}
+
+.print#graph6{
+    display: block;
+    visibility: block;
+}
+
+.print#graph7{
+    display: block;
+    visibility: block;
+}
+
+.print#graph8{
+    display: block;
+    visibility: block;
+}
+
+.print#graph9{
+    display: block;
+    visibility: block;
+}
+
+
+
+
+
+
+
