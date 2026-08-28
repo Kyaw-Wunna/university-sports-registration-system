@@ -90,7 +90,7 @@ include_once "./anav.php";
                                     Analysis of Previous Competition(2024SEM1)
                                 </div>
                                 <div class = "card-body" id = "card">
-                                    <canvas id = "bar" class = "chart" width = "400" height =  "300"></canvas>
+                                    <canvas id = "bar" class = "chart" width = "480" height =  "320"></canvas>
                                 </div>
                                 
                                 
@@ -106,7 +106,7 @@ include_once "./anav.php";
                                 </div>
                                 <div class = "card-body">
                                     <div>
-                                        <canvas id = "line" class = "chart" width = "400" height =  "300"></canvas>
+                                        <canvas id = "line" class = "chart" width = "480" height =  "320"></canvas>
                                     </div>
                                 </div>
                                 
@@ -123,7 +123,7 @@ include_once "./anav.php";
                                     Analysis Chart Of Most Interested Sports By 200 Students </br> (Male-100/Female-100)
                                 </div>
                                 <div class = "card-body">
-                                    <canvas id = "radar" class = "chart" width = "400" height =  "200"></canvas>
+                                    <canvas id = "radar" class = "chart" width = "580" height =  "300"></canvas>
                                 </div>
                                 
                                 <button class = "btn btn-primary col-3 fs-5" id = "print8">Print</button>
@@ -138,7 +138,7 @@ include_once "./anav.php";
                                 </div>
                                 <div class = "card-body">
                                     <div style = "height: 700px;" >
-                                        <canvas id = "doughnut" class = "chart" width = "400" height =  "200"></canvas>
+                                        <canvas id = "doughnut" class = "chart" width = "580" height =  "300"></canvas>
                                     </div>
                                 </div>
                                
@@ -497,6 +497,7 @@ include_once "./anav.php";
                     }]
                 },
                 options: {
+                    responsive: false,
                     scales: {
                     y: {
                         beginAtZero: true
@@ -518,7 +519,9 @@ include_once "./anav.php";
                     borderWidth: 1
                     }]
                 },
-                
+                options: {
+                    responsive: false
+                }
                 });
 
                 Chart.defaults.font.size = 20;
@@ -535,6 +538,7 @@ include_once "./anav.php";
                     }]
                 },
                 options: {
+                    responsive: false,
                     scales: {
                     y: {
                         beginAtZero: true
@@ -575,6 +579,7 @@ include_once "./anav.php";
                 ]
                 },
                 options: {
+                    responsive: false,
                     scales: {
                             r: {
                                 pointLabels: {

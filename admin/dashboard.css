@@ -1,2 +1,72 @@
 
+#allCharts {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+#allCharts > .row {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-auto-rows: 450px;
+	gap: 1.5rem;
+	margin: 0;
+}
+
+#allCharts > .row.mt-5 {
+	margin-top: 0 !important;
+}
+
+#allCharts .graph {
+	width: 100%;
+	padding: 0;
+}
+
+#allCharts .card {
+	height: 100%;
+}
+
+#allCharts .card-body {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 340px;
+	box-sizing: border-box;
+	padding: 10px;
+	overflow: visible;
+}
+
+#allCharts .card-body > div[style] {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 300px !important;
+}
+
+#allCharts .chart {
+	display: block;
+	max-width: 100%;
+	object-fit: contain;
+}
+
+#allCharts #bar,
+#allCharts #line {
+	width: 480px !important;
+	height: 320px !important;
+}
+
+#allCharts #radar,
+#allCharts #doughnut {
+	width: 580px !important;
+	height: 300px !important;
+}
+
+@media (max-width: 768px) {
+	#allCharts > .row {
+		grid-template-columns: 1fr;
+		grid-auto-rows: 450px;
+	}
+}
+
 
